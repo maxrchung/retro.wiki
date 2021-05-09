@@ -22,7 +22,6 @@ helm install ingress ingress-nginx/ingress-nginx
 
 # Check that ingress is running
 POD_NAME=$(kubectl get pods -l app.kubernetes.io/name=ingress-nginx -o jsonpath='{.items[0].metadata.name}')
-echo $POD_NAME
 kubectl exec -it $POD_NAME -- /nginx-ingress-controller --version
 
 # Local Helm deploy
@@ -33,3 +32,7 @@ helm uninstall retro
 # Shell into local node to troubleshoot host path
 docker run -it --rm --privileged --pid=host justincormack/nsenter1
 cd "/run/desktop/mnt/host/c/Users/Wax Chug da Gwad/Desktop/maxrchung_rails"
+
+# Shell into pod
+kubectl get pods
+kubectl exec -it POD_NAME -- /bin/bash
