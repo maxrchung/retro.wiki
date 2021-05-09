@@ -1,3 +1,4 @@
+```bash
 # Install Docker Desktop with Kubernetes
 # Install Helm
 
@@ -37,3 +38,4 @@ cd helm
 helm install maxrchung-rails . --set railsEnv=production --set local=false
 helm upgrade maxrchung-rails . --set railsEnv=production --set local=false
 helm uninstall maxrchung-rails
+```
