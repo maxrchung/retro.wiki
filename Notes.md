@@ -1,4 +1,4 @@
-```
+```bash
 # Setup dev environment
 cd frontend
 yarn dev
